@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2eb">
+    <meta name="description" content="A friendly, responsive Tic-Tac-Toe game for two players.">
+    <title>Tic-Tac-Toe — A little friendly rivalry</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Tic-Tac-Toe home"><span class="brand-mark" aria-hidden="true">✳</span> PLAYROOM</a>
+        <span class="top-note">PASS THE DEVICE · PLAY TOGETHER</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">THE CLASSIC, REIMAGINED</p>
+        <h1 id="page-title">Tic-Tac-Toe<span class="title-dot">.</span></h1>
+        <p class="subtitle">A little friendly rivalry never hurt.</p>
+      </section>
+
+      <section class="game-layout" aria-label="Tic-Tac-Toe game">
+        <div class="board-wrap">
+          <div class="board-heading">
+            <span class="board-label">THE BOARD</span>
+            <span class="round-label">ROUND <span id="round-number">01</span></span>
+          </div>
+          <div class="board" role="group" aria-label="Nine-cell game board">
+            <button class="cell" type="button" data-cell="0" aria-label="Row 1, column 1, empty"></button>
+            <button class="cell" type="button" data-cell="1" aria-label="Row 1, column 2, empty"></button>
+            <button class="cell" type="button" data-cell="2" aria-label="Row 1, column 3, empty"></button>
+            <button class="cell" type="button" data-cell="3" aria-label="Row 2, column 1, empty"></button>
+            <button class="cell" type="button" data-cell="4" aria-label="Row 2, column 2, empty"></button>
+            <button class="cell" type="button" data-cell="5" aria-label="Row 2, column 3, empty"></button>
+            <button class="cell" type="button" data-cell="6" aria-label="Row 3, column 1, empty"></button>
+            <button class="cell" type="button" data-cell="7" aria-label="Row 3, column 2, empty"></button>
+            <button class="cell" type="button" data-cell="8" aria-label="Row 3, column 3, empty"></button>
+          </div>
+          <p class="keyboard-hint">Choose any empty square to make your move.</p>
+        </div>
+
+        <aside class="game-panel" aria-label="Game status and score">
+          <div class="turn-card">
+            <div class="panel-kicker"><span class="live-dot" aria-hidden="true"></span> NOW PLAYING</div>
+            <p class="turn-message" id="game-status" aria-live="polite" aria-atomic="true">X's turn</p>
+            <p class="turn-detail" id="turn-detail">Make your move, Player X.</p>
+          </div>
+
+          <div class="score-card">
+            <div class="score-header"><span class="panel-kicker">MATCH SCORE</span><span class="score-caption">THIS SESSION</span></div>
+            <div class="score-grid">
+              <div class="score-item score-x"><span class="score-symbol">X</span><span class="score-name">PLAYER X</span><strong id="score-x">0</strong></div>
+              <div class="score-item score-draw"><span class="score-symbol">—</span><span class="score-name">DRAWS</span><strong id="score-draw">0</strong></div>
+              <div class="score-item score-o"><span class="score-symbol">O</span><span class="score-name">PLAYER O</span><strong id="score-o">0</strong></div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button class="button button-primary" id="restart-button" type="button"><span aria-hidden="true">↻</span> New round</button>
+            <button class="button button-quiet" id="reset-score-button" type="button">Reset score</button>
+          </div>
+          <p class="panel-footnote">No setup. No pressure. Just one more round.</p>
+        </aside>
+      </section>
+
+      <footer class="footer"><span>MADE FOR YOUR NEXT BREAK</span><span>× &nbsp; O &nbsp; ×</span></footer>
+    </main>
+  </body>
+</html>
